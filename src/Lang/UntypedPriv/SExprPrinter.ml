@@ -77,5 +77,4 @@ and tr_clause (xs, body) =
     tr_expr body
   ]
 
-let tr_program p = 
-  tr_expr p
+let tr_program = tr_expr
